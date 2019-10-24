@@ -17,7 +17,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 
 ## **Introduction**
 
-The Validation Extention executes page displays the results for the application having been run automatically as part of the after_snapshot extentions. The detail of the validation check results and actions are shown and explained below. <br/>Once the validation results have been reviewed the "Delivery advice (by Consultant) can be selected "Ready for Delivery" or "Rework Required".
+The Validation Extension executes page displays the results for the application having been run automatically as part of the after_snapshot extensions. The detail of the validation check results and actions are shown and explained below. <br/>Once the validation results have been reviewed the "Delivery advice (by Consultant) can be selected "Ready for Delivery" or "Rework Required".
 
 
 <a name="situation"></a>
