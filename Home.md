@@ -59,8 +59,35 @@ The output will be shown in "Execute" tab of CMS in "Reports and Logs" section w
 
 <a name="expect"></a>
 ## What results can you expect?
-
 This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook.<br/>
+**Focus of this Extension is:**
+The output Excel consists of Summary report for below indicators and the detail reports for few checks: 
+* Unreviewed DLMs count 
+* Dead Code delta for latest 2 snapshots (in %) : Provides the delta (in percentage) of dead code between two latest snapshots. The check will be passed if delta is less than 5% else failed.
+* TQI Variation (in %): Provides the variation (in percentage) of TQI (Total Quality Index) between two latest snapshots. 
+* Transferability (in %): Provides the variation (in percentage) of Transferability Health Factor between two latest snapshots.
+* Efficiency (in %): Provides the variation (in percentage) of Efficiency Health Factor between two latest snapshots. 
+* Security (in %): Provides the variation (in percentage) of Security Health Factor between two latest snapshots. 
+* Changeability (in %): Provides the variation (in percentage) of Changeability Health Factor between two latest snapshots. 
+* Robustness (in %): Provides the variation (in percentage) of Robustness Health Factor between two latest snapshots. 
+* Critical Variation (in %): Provides the variation (in percentage) of Critical Violations between two latest snapshots. 
+* Code Lines Variation (in %): Provides the variation (in percentage) of Code Lines between two latest snapshots. 
+* Added Quality Rule
+* Deleted Quality Rule
+* AFP variation in %
+* LOC/FP Ratio
+* %added code not part of AFP
+* Previous AEFP;AETP
+* Current FP
+* Artifact coverage Current version
+* Arififact coverge Previous version
+* Empty Transaction Current
+* Empty Transaction Previous
+* Current AEFP
+* Current AETP
+* AEFP/AETP ratio: Provides the AEFP vs AETP Ratio. This ratio determines application’s functionality vs the technical aspects.
+* Artifact Coverage variation
+* Empty Txn Ratio: Provides the ratio of Empty vs non – empty transactions. 
 
 
 <a name="KnownIssues"></a>
