@@ -73,8 +73,11 @@ This extension contains a set of queries which will be run against the Schema of
 
 <a name="RN"></a>
 ##  Release Notes
+#### Version 1.0.1
+- Fixed the issue for Common objects, Added Quality Rule,Deleted Quality Rule, AEFP\AETP ratio difference,Artifact coverage,Empty transaction,Artifact coverage Previous,Empty transaction Previous,Technologies Not Interacting
 #### Version 1.0.0
 - Initial publication
+
 
 
  
