@@ -100,6 +100,9 @@ The output Excel consists of Summary report for below indicators and the detail 
 
 <a name="RN"></a>
 ##  Release Notes
+
+#### Version 1.0.3
+- Fixed the issue for Artifacts Coverage Variation %
 #### Version 1.0.2
 - Fixed the issue for Artifact coverage current and Previous version,Technologies Not Interacting
 
